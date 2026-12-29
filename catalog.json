@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "collection": "OneRoom AI Lab",
+  "homepage": "https://1room.dev/",
+  "topic": "Project continuity across AI tools",
+  "notes": [
+    {
+      "id": "R01",
+      "revision": 1,
+      "question": "Can an old decision return when events arrive late?",
+      "evidence": "synthetic",
+      "result": "Last arrival chose a stale format in 4 of 6 orders. Highest revision did so in 0 of 6.",
+      "limits": "One linear history with trusted revision numbers. Concurrent edits and ties are excluded.",
+      "path": "notes/revisions.md",
+      "example": "examples/handoff.py",
+      "function": "revisions",
+      "output": "R01 errors: arrival=4/6 revision=0/6",
+      "background": "https://docs.python.org/3/library/itertools.html#itertools.permutations"
+    },
+    {
+      "id": "S01",
+      "revision": 1,
+      "question": "Can a second project change the first project’s settings?",
+      "evidence": "synthetic",
+      "result": "Global selection missed both Fern settings. Restricting candidates to Fern missed 0 of 2.",
+      "limits": "Project labels are trusted. This test does not evaluate access controls or authorization.",
+      "path": "notes/scope.md",
+      "example": "examples/handoff.py",
+      "function": "scope",
+      "output": "S01 errors: global=2/2 scoped=0/2",
+      "background": "https://docs.python.org/3/library/functions.html#max"
+    },
+    {
+      "id": "E01",
+      "revision": 1,
+      "question": "Can repeated context change a vote without new evidence?",
+      "evidence": "synthetic",
+      "result": "Counting rows favored CSV by 3 to 2. Counting one vote per origin favored JSON by 2 to 1.",
+      "limits": "One invented replay pattern. Distinct labels cannot establish independence or factual accuracy.",
+      "path": "notes/echoes.md",
+      "example": "examples/handoff.py",
+      "function": "echoes",
+      "output": "E01 votes CSV/JSON: raw=3/2 unique=1/2",
+      "background": "https://docs.python.org/3/library/collections.html#collections.Counter"
+    }
+  ]
+}
