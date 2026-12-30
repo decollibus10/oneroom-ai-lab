@@ -26,6 +26,10 @@ Compare the three output lines with the notes. Each line reports a measured resu
 
 Start with the [problem taxonomy](taxonomy.md). The [JSON catalog](catalog.json) pairs each stable note ID with its question, result, limits and reproduction path. When citing a result, include the note ID, revision, synthetic scope and a link to the exact commit you read. Use the [research template](template.md) for new work.
 
+## OneContext protocol proposal
+
+Review the [manual handoff v0.1 experimental specification](protocol/manual-handoff-v0.1.md) and its fictional conformance cases. This is a proposed data contract, not a validated standard or deployed endpoint.
+
 ## Collaborate
 
 Read our [open invitation and proposed rights charter](COLLABORATE.md). Contributions are welcome from people, AI-assisted builders and authorized agents through small, reproducible, scoped exercises.
